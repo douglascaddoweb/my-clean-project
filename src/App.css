@@ -1,0 +1,61 @@
+h1 {
+  font-size: 5rem;
+  color: black;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form, .list {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 1rem;
+  background-color: #fff;
+  padding: 2rem 1rem;
+  border-radius: 10px;
+}
+
+.form input {
+  border: 1px #ddd solid;
+  padding: 0.587rem;
+  border-radius: 5px;
+  width: 20rem;
+}
+
+.form button {
+  border: 1px #ddd solid;
+  padding: 0.587rem 1rem;
+  border-radius: 5px;
+  background-color: rgb(0, 110, 255);
+  color: #fff;
+  cursor: pointer;
+}
+
+.form button:hover {
+  background-color: rgb(1, 77, 175);
+}
+
+.list ul {
+  list-style: none;
+}
+
+.list ul li {
+  color: #000;
+  margin-bottom: 5px;
+}
+.list ul li button {
+  background-color: #ddd;
+  border: #bbb solid 1px;
+  padding: 2px 4px;
+  color: #999;
+  cursor: pointer;
+}
+.list ul li button:hover {
+  background-color: #eee;
+}
